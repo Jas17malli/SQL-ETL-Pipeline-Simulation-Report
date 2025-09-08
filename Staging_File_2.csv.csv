@@ -1,0 +1,6 @@
+transaction_id,customer_id,product_id,quantity,price,transaction_date,customer_name,email,location
+3,103,P02,3,10,12-01-2025,Alice Johnson,alice.j@example.com,Chicago
+4,104,P04,1,12,13-01-2025,Bob Brown,bob.brown@example.com,Houston
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
